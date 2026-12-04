@@ -4,6 +4,8 @@ Version-controlled reusable skills for Permaculture Works software, operations, 
 
 ## Current skills
 
+- `skills/update-dependencies/` — controlled dependency upgrades, advisory remediation, reproducible lockfiles and release verification.
+
 - `skills/web-security-quality-audit/` — repeatable evidence-based web security, privacy, reliability, accessibility, performance, maintainability, and release-readiness auditing.
 - `skills/landscape-digital-twin/` — address- or GPS-bounded landscape digital twins with provenance-aware terrain, hydrology, soils, solar, earthworks, and permaculture analysis layers.
 - `skills/terrain-site-analysis/` — independently sourced DEM terrain contours, slope, aspect, and conceptual cut/fill; export GeoTIFF, GeoJSON, KML and reproducible reports (includes public Hager Park example).
